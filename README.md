@@ -21,8 +21,3 @@ Notes on forward variance curves, stochastic volatility, power-payoff options,
 and variance swap calibration.
 
 [PDF](variance-swaps-stochastic-volatility.pdf)
-
-## Disclaimer
-
-These are personal study notes provided for educational purposes. They are works
-in progress and should not be treated as definitive references or financial advice.
